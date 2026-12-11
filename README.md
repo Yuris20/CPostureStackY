@@ -1,8 +1,6 @@
 # CPostureStackY - Cloud Security & Health Assessment Plugin per OpenStack
 
-CPostureStackY è un plugin scritto in Python che, al termine del
-deployment, analizza in **sola lettura** lo stato dell'infrastruttura OpenStack
-tramite `openstacksdk` e genera un report HTML. 
+CPostureStackY è un plugin scritto in Python al termine del deployment, analizza in **sola lettura** lo stato dell'infrastruttura OpenStack tramite `openstacksdk` e genera un report HTML. 
 L'analisi è **workload-centric**:
 dà priorità a ciò che impatta le VM in esecuzione e tiene separata la semplice
 "igiene" della configurazione.
